@@ -1,9 +1,1 @@
-Welcome! This is the repository for my website at https://patak.dev
-
-Blog posts are licensed under MIT. There are some images in the public folder from [unsplash](https://unsplash.com/)
-
-To get the project running
-```
-pnpm install
-pnpm run dev
-```
+💕Minden Patak kék fénybe él szabadon és a patak víze is ja és aki azt irta be hogy a víz kuncog töröltem meg hazugságvolt💕
